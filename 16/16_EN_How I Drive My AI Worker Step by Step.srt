@@ -1,0 +1,52 @@
+1
+00:00:03,000 --> 00:00:06,500
+k: drive the worker.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do [k].
+
+3
+00:00:15,000 --> 00:00:19,000
+Claude writes the Step 1 prompt.
+
+4
+00:00:19,500 --> 00:00:23,500
+Step 1: scaffold the whole project.
+
+5
+00:00:31,000 --> 00:00:35,000
+Hand it to Claude Code.
+do [step1].
+
+6
+00:00:57,000 --> 00:01:01,000
+It pushed to a side branch.
+
+7
+00:01:03,000 --> 00:01:07,000
+One commit. Eighty files changed.
+
+8
+00:01:07,500 --> 00:01:11,500
+It can't push to main. You merge.
+
+9
+00:01:23,000 --> 00:01:27,000
+Claude Code flags a deviation.
+
+10
+00:01:33,000 --> 00:01:37,000
+You approve. On to the next step.
+
+11
+00:01:43,000 --> 00:01:47,000
+Each step: prompt, run, merge.
+
+12
+00:01:53,000 --> 00:01:57,000
+Ten steps. Ten merges. All in.
+
+13
+00:01:59,000 --> 00:02:01,500
+Next: the build.

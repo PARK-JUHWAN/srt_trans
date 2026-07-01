@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+s: localize the subscription.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [s].
+
+3
+00:00:17,000 --> 00:00:21,000
+The subscription, in 36 languages.
+
+4
+00:00:33,000 --> 00:00:37,000
+And the slogans and metadata again.
+
+5
+00:00:41,000 --> 00:00:45,000
+Keep these files.
+You'll need them later.
+
+6
+00:00:45,500 --> 00:00:47,800
+Next: the review PDF.

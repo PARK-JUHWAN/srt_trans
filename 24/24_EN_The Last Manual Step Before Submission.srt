@@ -1,0 +1,59 @@
+1
+00:00:03,000 --> 00:00:06,500
+S: paste it into App Store Connect.
+
+2
+00:00:16,000 --> 00:00:20,000
+Pro Monthly: Missing Metadata.
+
+3
+00:00:26,000 --> 00:00:30,000
+First, the group localization.
+
+4
+00:00:31,000 --> 00:00:34,000
+Add one. Pick the language.
+
+5
+00:00:34,500 --> 00:00:38,000
+Paste the group display name.
+
+6
+00:00:38,500 --> 00:00:42,000
+Keep "Use App Name." Create.
+
+7
+00:00:47,000 --> 00:00:51,000
+Repeat for every language.
+
+8
+00:01:03,000 --> 00:01:07,000
+Then the subscription, Pro Monthly.
+
+9
+00:01:17,000 --> 00:01:21,000
+Add a localization. Pick the language.
+
+10
+00:01:21,500 --> 00:01:25,000
+Display name: Ctrl+C, paste.
+
+11
+00:01:25,500 --> 00:01:29,000
+Description: Ctrl+C, paste. Add.
+
+12
+00:01:33,000 --> 00:01:37,000
+Every language, all over again.
+
+13
+00:02:21,000 --> 00:02:25,000
+Add for Review. Submit.
+
+14
+00:02:29,000 --> 00:02:33,000
+Waiting for review.
+
+15
+00:02:33,500 --> 00:02:34,600
+Next: the verdict.

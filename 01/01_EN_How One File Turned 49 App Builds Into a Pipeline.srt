@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+App #50. a-1: topic selection.
+
+2
+00:00:06,500 --> 00:00:10,000
+Read [ios_head.txt] first.
+
+3
+00:00:21,000 --> 00:00:25,000
+Command: do [a-1].
+
+4
+00:00:37,000 --> 00:00:41,000
+Portfolio is full of weather apps.
+
+5
+00:00:41,000 --> 00:00:45,000
+Search a different pain pool.
+
+6
+00:00:45,000 --> 00:00:49,000
+Weak ideas cut. Too close. SKIP.
+
+7
+00:00:49,000 --> 00:00:53,000
+Topic: sax & clarinet reed tracker.
+
+8
+00:00:53,000 --> 00:00:57,000
+Which reed today? When to retire?
+
+9
+00:00:57,000 --> 00:01:00,500
+The topic is 90%. Code is a day.
+
+10
+00:01:00,500 --> 00:01:02,900
+Next: designing the algorithm.

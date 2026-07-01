@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+d-2: inspect the blueprint.
+
+2
+00:00:09,000 --> 00:00:13,000
+A second AI checks the blueprint.
+
+3
+00:00:25,000 --> 00:00:29,000
+It checks CLAUDE.md against the rules.
+
+4
+00:00:31,000 --> 00:00:35,000
+The machine catches what you miss.
+
+5
+00:00:53,000 --> 00:00:57,000
+Send the report back to the writer.
+
+6
+00:01:19,000 --> 00:01:23,000
+It rewrites the blueprint.
+
+7
+00:01:25,000 --> 00:01:29,000
+The key? The manual adds it later.
+Trust the sequence, not the checker.
+
+8
+00:01:29,500 --> 00:01:32,900
+Next: create the App Store listing.

@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+j: push the spec.
+
+2
+00:00:07,000 --> 00:00:11,000
+Public repo is just the website.
+The spec stays private.
+
+3
+00:00:12,000 --> 00:00:15,500
+No PowerShell? Use the web upload.
+
+4
+00:00:19,000 --> 00:00:23,000
+Drag CLAUDE.md into the browser.
+
+5
+00:00:26,500 --> 00:00:30,000
+One commit and it's pushed.
+
+6
+00:00:30,500 --> 00:00:33,000
+Next: the screenshot slogans.

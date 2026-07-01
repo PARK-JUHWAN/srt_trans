@@ -1,0 +1,44 @@
+1
+00:00:03,000 --> 00:00:06,500
+i: connect RevenueCat.
+
+2
+00:00:18,000 --> 00:00:22,000
+This is where the money lands.
+
+3
+00:00:26,000 --> 00:00:30,000
+New app config.
+The Bundle ID must match.
+
+4
+00:01:01,000 --> 00:01:06,000
+New product. Match the Identifier.
+One char off, it never connects.
+
+5
+00:01:17,000 --> 00:01:21,000
+Attach it to the Pro entitlement.
+
+6
+00:01:39,000 --> 00:01:44,000
+Add it to the default offering.
+The chain must connect.
+
+7
+00:01:55,000 --> 00:01:59,000
+Two key types here.
+Secrets never touch your code.
+
+8
+00:02:09,000 --> 00:02:13,000
+Copy the public SDK key.
+The writer bakes it into the code.
+
+9
+00:02:14,000 --> 00:02:18,000
+A real key, never a placeholder.
+
+10
+00:02:18,500 --> 00:02:20,000
+Next: push the final CLAUDE.md.

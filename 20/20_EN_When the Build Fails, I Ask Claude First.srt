@@ -1,0 +1,40 @@
+1
+00:00:03,000 --> 00:00:06,500
+testflight: test it for real.
+
+2
+00:00:07,000 --> 00:00:11,000
+Beta review fails without test info.
+
+3
+00:00:17,000 --> 00:00:21,000
+The build flags Missing Compliance.
+
+4
+00:00:25,000 --> 00:00:29,000
+Clear it: encryption is None.
+
+5
+00:00:41,000 --> 00:00:45,000
+Make an internal testing group.
+
+6
+00:00:49,000 --> 00:00:53,000
+Add yourself. You're tester one.
+
+7
+00:01:09,000 --> 00:01:13,000
+The invite lands in your inbox.
+
+8
+00:01:23,000 --> 00:01:27,000
+Open it on your phone.
+Install through TestFlight.
+
+9
+00:01:37,000 --> 00:01:41,000
+It runs on real hardware.
+
+10
+00:01:47,000 --> 00:01:51,000
+Next: review and submit.
