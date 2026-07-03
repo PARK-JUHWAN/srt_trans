@@ -1,0 +1,23 @@
+1
+00:00:03,000 --> 00:00:06,500
+a-2: desenhar o motor.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do [a-2].
+
+3
+00:00:16,500 --> 00:00:20,000
+A desenhar o ReedRotate.
+
+4
+00:00:20,000 --> 00:00:24,000
+A ligar a Open-Meteo API.
+
+5
+00:00:27,000 --> 00:00:31,000
+Abaixo de 35, descarta-se. Pontuámos 48.
+
+6
+00:00:31,000 --> 00:00:33,000
+A seguir: dar nome à app.

@@ -1,0 +1,44 @@
+1
+00:00:03,000 --> 00:00:06,500
+i: conectar RevenueCat.
+
+2
+00:00:18,000 --> 00:00:22,000
+Aquí es donde llega el dinero.
+
+3
+00:00:26,000 --> 00:00:30,000
+Nueva configuración de app.
+El Bundle ID debe coincidir.
+
+4
+00:01:01,000 --> 00:01:06,000
+Nuevo producto. Haz coincidir el identificador.
+Un solo carácter mal, y nunca conecta.
+
+5
+00:01:17,000 --> 00:01:21,000
+Adjúntalo al entitlement Pro.
+
+6
+00:01:39,000 --> 00:01:44,000
+Añádelo al offering predeterminado.
+La cadena debe quedar conectada.
+
+7
+00:01:55,000 --> 00:01:59,000
+Aquí hay dos tipos de clave.
+Los secretos nunca tocan tu código.
+
+8
+00:02:09,000 --> 00:02:13,000
+Copia la clave pública del SDK.
+El escritor la integra en el código.
+
+9
+00:02:14,000 --> 00:02:18,000
+Una clave real, nunca un placeholder.
+
+10
+00:02:18,500 --> 00:02:20,000
+Sigue: subir el CLAUDE.md final.

@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+N: de lokale build.
+
+2
+00:00:11,000 --> 00:00:15,000
+Clone de repo naar je pc.
+
+3
+00:00:23,000 --> 00:00:27,000
+Maak het app-icoon in GPT.
+
+4
+00:00:47,000 --> 00:00:51,000
+Zet het in assets/icon.
+
+5
+00:00:57,000 --> 00:01:01,500
+flutter create genereert iOS opnieuw.
+Schrijf die bestanden nooit met de hand.
+
+6
+00:01:11,000 --> 00:01:15,000
+Commit het opnieuw gegenereerde project.
+
+7
+00:01:16,000 --> 00:01:20,000
+Push direct naar main.
+
+8
+00:01:20,500 --> 00:01:22,500
+Volgende: de cloud-build.

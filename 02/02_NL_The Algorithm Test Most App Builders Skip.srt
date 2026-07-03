@@ -1,0 +1,23 @@
+1
+00:00:03,000 --> 00:00:06,500
+a-2: de engine ontwerpen.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do [a-2].
+
+3
+00:00:16,500 --> 00:00:20,000
+ReedRotate ontwerpen.
+
+4
+00:00:20,000 --> 00:00:24,000
+De Open-Meteo API aansluiten.
+
+5
+00:00:27,000 --> 00:00:31,000
+Onder 35: weggooien. Wij scoorden 48.
+
+6
+00:00:31,000 --> 00:00:33,000
+Volgende: de app benoemen.

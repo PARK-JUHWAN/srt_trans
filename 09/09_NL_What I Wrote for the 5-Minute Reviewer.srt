@@ -1,0 +1,36 @@
+1
+00:00:03,000 --> 00:00:06,500
+f: de vermelding schrijven.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [f].
+
+3
+00:00:17,000 --> 00:00:21,000
+Het schrijft de hele storepagina.
+
+4
+00:00:25,000 --> 00:00:29,000
+Promo, beschrijving, keywords, URL's.
+
+5
+00:00:33,000 --> 00:00:37,500
+De EULA-link is de laatste regel.
+Sla je hem over, meteen afgewezen.
+
+6
+00:00:49,000 --> 00:00:53,000
+Keywords vermijden de woorden uit de naam.
+
+7
+00:00:53,000 --> 00:00:57,000
+Support-URL ingesteld, Marketing optioneel.
+
+8
+00:01:15,000 --> 00:01:19,000
+Dan notities voor de reviewer.
+
+9
+00:01:23,000 --> 00:01:26,000
+Volgende: ondertitel en privacy.

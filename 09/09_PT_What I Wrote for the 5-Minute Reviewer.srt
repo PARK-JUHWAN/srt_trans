@@ -1,0 +1,36 @@
+1
+00:00:03,000 --> 00:00:06,500
+f: escrever a ficha.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [f].
+
+3
+00:00:17,000 --> 00:00:21,000
+Escreve a página da loja inteira.
+
+4
+00:00:25,000 --> 00:00:29,000
+Promo, descrição, palavras-chave, URLs.
+
+5
+00:00:33,000 --> 00:00:37,500
+O link do EULA é a última linha.
+Se o saltares, rejeição imediata.
+
+6
+00:00:49,000 --> 00:00:53,000
+As palavras-chave evitam as palavras do Nome.
+
+7
+00:00:53,000 --> 00:00:57,000
+Support URL definido, Marketing opcional.
+
+8
+00:01:15,000 --> 00:01:19,000
+Depois, notas para o revisor.
+
+9
+00:01:23,000 --> 00:01:26,000
+A seguir: subtítulo e privacidade.

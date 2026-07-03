@@ -1,0 +1,59 @@
+1
+00:00:03,000 --> 00:00:06,500
+S: in App Store Connect einfügen.
+
+2
+00:00:16,000 --> 00:00:20,000
+Pro Monthly: Missing Metadata.
+
+3
+00:00:26,000 --> 00:00:30,000
+Zuerst die Gruppen-Lokalisierung.
+
+4
+00:00:31,000 --> 00:00:34,000
+Eine hinzufügen. Die Sprache wählen.
+
+5
+00:00:34,500 --> 00:00:38,000
+Den Anzeigenamen der Gruppe einfügen.
+
+6
+00:00:38,500 --> 00:00:42,000
+"Use App Name" beibehalten. Erstellen.
+
+7
+00:00:47,000 --> 00:00:51,000
+Für jede Sprache wiederholen.
+
+8
+00:01:03,000 --> 00:01:07,000
+Dann das Abo, Pro Monthly.
+
+9
+00:01:17,000 --> 00:01:21,000
+Eine Lokalisierung hinzufügen. Die Sprache wählen.
+
+10
+00:01:21,500 --> 00:01:25,000
+Anzeigename: Ctrl+C, einfügen.
+
+11
+00:01:25,500 --> 00:01:29,000
+Beschreibung: Ctrl+C, einfügen. Hinzufügen.
+
+12
+00:01:33,000 --> 00:01:37,000
+Jede Sprache, alles noch mal.
+
+13
+00:02:21,000 --> 00:02:25,000
+Add for Review. Einreichen.
+
+14
+00:02:29,000 --> 00:02:33,000
+Warten auf Review.
+
+15
+00:02:33,500 --> 00:02:34,600
+Als Nächstes: das Urteil.

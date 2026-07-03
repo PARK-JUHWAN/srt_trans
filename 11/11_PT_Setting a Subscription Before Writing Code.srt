@@ -1,0 +1,31 @@
+1
+00:00:03,000 --> 00:00:06,500
+h: criar a subscrição.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [h].
+
+3
+00:00:31,000 --> 00:00:35,000
+Um grupo por app. Para sempre.
+
+4
+00:00:45,000 --> 00:00:49,000
+Produto: saxreedlog_pro_monthly.
+
+5
+00:01:05,000 --> 00:01:09,000
+Define o preço mensal.
+
+6
+00:01:33,000 --> 00:01:37,000
+O nome do grupo usa o nome da app.
+
+7
+00:01:45,000 --> 00:01:49,000
+Ativa o período de tolerância de faturação.
+
+8
+00:01:49,000 --> 00:01:51,000
+A seguir: ligar o RevenueCat.

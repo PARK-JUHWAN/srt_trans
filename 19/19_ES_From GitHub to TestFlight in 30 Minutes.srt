@@ -1,0 +1,68 @@
+1
+00:00:03,000 --> 00:00:06,500
+magic: compilar en Codemagic.
+
+2
+00:00:10,000 --> 00:00:14,000
+Añade la app. Conecta GitHub.
+
+3
+00:00:19,000 --> 00:00:23,000
+Elige el repo. Proyecto: Flutter.
+
+4
+00:00:35,000 --> 00:00:39,000
+Compila solo iOS. Descarta Android.
+
+5
+00:00:56,000 --> 00:00:59,500
+Modo: Release.
+
+6
+00:01:12,000 --> 00:01:16,000
+Firma de código: Automática.
+
+7
+00:01:27,000 --> 00:01:32,000
+Elige el Bundle ID de la lista.
+Una sola clave firma todas las apps.
+
+8
+00:01:43,000 --> 00:01:47,000
+Activa el envío a revisión de TestFlight.
+
+9
+00:01:53,000 --> 00:01:57,000
+Inicia el build en main.
+
+10
+00:02:07,000 --> 00:02:11,500
+El build falló. No se encontró Scheme Runner.
+
+11
+00:02:21,000 --> 00:02:25,000
+Copia el error. Pásaselo al escritor.
+
+12
+00:02:29,000 --> 00:02:33,000
+La solución: regenerar los archivos de iOS.
+
+13
+00:02:41,000 --> 00:02:44,500
+Claude Code lo aplica.
+
+14
+00:02:44,500 --> 00:02:49,000
+Push bloqueado. Haz el merge de la rama a mano.
+
+15
+00:02:57,000 --> 00:03:01,000
+Vuelve a lanzar el build.
+
+16
+00:03:07,000 --> 00:03:11,000
+Build terminado. Marca verde.
+
+17
+00:03:11,500 --> 00:03:14,000
+Sigue: TestFlight en un dispositivo real.

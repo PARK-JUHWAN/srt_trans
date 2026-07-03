@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+s: localizar a subscrição.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [s].
+
+3
+00:00:17,000 --> 00:00:21,000
+A subscrição, em 36 idiomas.
+
+4
+00:00:33,000 --> 00:00:37,000
+E os slogans e metadados outra vez.
+
+5
+00:00:41,000 --> 00:00:45,000
+Guarda estes ficheiros.
+Vais precisar deles mais tarde.
+
+6
+00:00:45,500 --> 00:00:47,800
+A seguir: o PDF de revisão.

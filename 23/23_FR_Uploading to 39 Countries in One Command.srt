@@ -1,0 +1,43 @@
+1
+00:00:03,000 --> 00:00:06,500
+fast : localiser toute la fiche.
+
+2
+00:00:09,000 --> 00:00:13,000
+Pas de captures. Pas de traductions.
+
+3
+00:00:17,000 --> 00:00:21,000
+Six captures fournies.
+Tout le reste est automatisé.
+
+4
+00:00:57,000 --> 00:01:01,000
+Claude Code le traduit.
+
+5
+00:01:35,000 --> 00:01:39,000
+Il génère une capture par locale.
+
+6
+00:01:45,000 --> 00:01:49,000
+app_config contient les IDs.
+Une clé API t'authentifie.
+
+7
+00:02:03,000 --> 00:02:07,000
+build_fastlane.py génère tout.
+39 locales. 234 fichiers de capture.
+
+8
+00:02:07,500 --> 00:02:11,000
+Une commande : fastlane upload.
+
+9
+00:02:21,000 --> 00:02:25,000
+Actualise. Chaque locale est en ligne.
+
+10
+00:02:26,000 --> 00:02:30,000
+Ensuite : les métadonnées de l'abonnement.
+Cette fois, à la main.

@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+N : le build local.
+
+2
+00:00:11,000 --> 00:00:15,000
+Clone le repo sur ton PC.
+
+3
+00:00:23,000 --> 00:00:27,000
+Crée l'icône de l'app dans GPT.
+
+4
+00:00:47,000 --> 00:00:51,000
+Dépose-la dans assets/icon.
+
+5
+00:00:57,000 --> 00:01:01,500
+flutter create régénère iOS.
+N'écris jamais ces fichiers à la main.
+
+6
+00:01:11,000 --> 00:01:15,000
+Fais un commit du projet régénéré.
+
+7
+00:01:16,000 --> 00:01:20,000
+Pousse directement sur main.
+
+8
+00:01:20,500 --> 00:01:22,500
+Ensuite : le build cloud.

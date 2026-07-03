@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+e: registar a app.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [e].
+
+3
+00:00:17,000 --> 00:00:21,000
+Devolve os valores para colar.
+
+4
+00:00:37,000 --> 00:00:41,000
+Primeiro, regista o App ID.
+
+5
+00:01:05,000 --> 00:01:09,000
+Explicit Bundle ID: com.osk.saxreedlog.
+
+6
+00:01:37,000 --> 00:01:41,000
+Depois, uma nova App no App Store Connect.
+
+7
+00:02:01,000 --> 00:02:05,000
+Nome, idioma, Bundle ID, SKU.
+
+8
+00:02:07,000 --> 00:02:11,000
+Quatro campos. Bloqueados para sempre.
+
+9
+00:02:11,000 --> 00:02:15,000
+Cria a app.
+
+10
+00:02:15,000 --> 00:02:18,500
+A seguir: escrever o texto da ficha.

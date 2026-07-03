@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+App #50. a-1: selección de tema.
+
+2
+00:00:06,500 --> 00:00:10,000
+Primero lee [ios_head.txt].
+
+3
+00:00:21,000 --> 00:00:25,000
+Command: do [a-1].
+
+4
+00:00:37,000 --> 00:00:41,000
+El portafolio está lleno de apps del clima.
+
+5
+00:00:41,000 --> 00:00:45,000
+Busca en otro grupo de problemas.
+
+6
+00:00:45,000 --> 00:00:49,000
+Ideas flojas, descartadas. Muy parecida. OMITIR.
+
+7
+00:00:49,000 --> 00:00:53,000
+Tema: rastreador de cañas de sax y clarinete.
+
+8
+00:00:53,000 --> 00:00:57,000
+¿Qué caña hoy? ¿Cuándo jubilarla?
+
+9
+00:00:57,000 --> 00:01:00,500
+El tema es el 90%. El código, un día.
+
+10
+00:01:00,500 --> 00:01:02,900
+Sigue: diseñar el algoritmo.

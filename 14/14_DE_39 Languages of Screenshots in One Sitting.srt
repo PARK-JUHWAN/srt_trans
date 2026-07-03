@@ -1,0 +1,15 @@
+1
+00:00:03,000 --> 00:00:06,500
+M: den Store-Text schreiben.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do only [m].
+
+3
+00:00:20,000 --> 00:00:24,500
+Zwei Dateien: Slogans und Metadaten.
+
+4
+00:00:26,700 --> 00:00:27,900
+Als Nächstes: die Landing-Page.

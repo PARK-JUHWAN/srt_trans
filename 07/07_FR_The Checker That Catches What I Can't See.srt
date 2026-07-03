@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+d-2 : inspecter le plan.
+
+2
+00:00:09,000 --> 00:00:13,000
+Une deuxième IA vérifie le plan.
+
+3
+00:00:25,000 --> 00:00:29,000
+Elle confronte CLAUDE.md aux règles.
+
+4
+00:00:31,000 --> 00:00:35,000
+La machine repère ce que tu rates.
+
+5
+00:00:53,000 --> 00:00:57,000
+Renvoie le rapport au rédacteur.
+
+6
+00:01:19,000 --> 00:01:23,000
+Il réécrit le plan.
+
+7
+00:01:25,000 --> 00:01:29,000
+Le point clé ? Le manuel l'ajoute plus tard.
+Fie-toi à la séquence, pas au vérificateur.
+
+8
+00:01:29,500 --> 00:01:32,900
+Ensuite : créer la fiche App Store.

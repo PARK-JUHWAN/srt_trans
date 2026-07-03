@@ -1,0 +1,31 @@
+1
+00:00:03,000 --> 00:00:06,500
+c-1: die App eintragen.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [c-1].
+
+3
+00:00:12,000 --> 00:00:16,000
+Es kommt eine Zeile zurück.
+
+4
+00:00:17,000 --> 00:00:21,000
+Kein Code nötig. Das schaffst du.
+
+5
+00:00:21,000 --> 00:00:25,000
+portfolio.txt öffnen. Reiner Text.
+
+6
+00:00:25,000 --> 00:00:29,000
+Als Zeile 50 einfügen. Speichern.
+
+7
+00:00:29,000 --> 00:00:31,500
+Bei der nächsten Themensuche wird das übersprungen.
+
+8
+00:00:31,500 --> 00:00:33,000
+Als Nächstes: CLAUDE.md schreiben.

@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+s : localiser l'abonnement.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [s].
+
+3
+00:00:17,000 --> 00:00:21,000
+L'abonnement, en 36 langues.
+
+4
+00:00:33,000 --> 00:00:37,000
+Et de nouveau les slogans et les métadonnées.
+
+5
+00:00:41,000 --> 00:00:45,000
+Garde ces fichiers.
+Tu en auras besoin plus tard.
+
+6
+00:00:45,500 --> 00:00:47,800
+Ensuite : le PDF de revue.
