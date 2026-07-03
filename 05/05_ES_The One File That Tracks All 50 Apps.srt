@@ -1,0 +1,31 @@
+1
+00:00:03,000 --> 00:00:06,500
+c-1: registrar la app.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [c-1].
+
+3
+00:00:12,000 --> 00:00:16,000
+Devuelve una sola línea.
+
+4
+00:00:17,000 --> 00:00:21,000
+Aquí no hay código. Tú puedes con esto.
+
+5
+00:00:21,000 --> 00:00:25,000
+Abre portfolio.txt. Texto plano.
+
+6
+00:00:25,000 --> 00:00:29,000
+Pégalo como línea 50. Guarda.
+
+7
+00:00:29,000 --> 00:00:31,500
+La próxima búsqueda de tema se salta esto.
+
+8
+00:00:31,500 --> 00:00:33,000
+Sigue: escribir CLAUDE.md.

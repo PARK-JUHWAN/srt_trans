@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+App #50. a-1 : choix du sujet.
+
+2
+00:00:06,500 --> 00:00:10,000
+Lis d'abord [ios_head.txt].
+
+3
+00:00:21,000 --> 00:00:25,000
+Command: do [a-1].
+
+4
+00:00:37,000 --> 00:00:41,000
+Le portfolio déborde d'applis météo.
+
+5
+00:00:41,000 --> 00:00:45,000
+On vise un autre créneau de problèmes.
+
+6
+00:00:45,000 --> 00:00:49,000
+Idées faibles écartées. Trop proche. On passe.
+
+7
+00:00:49,000 --> 00:00:53,000
+Sujet : tracker d'anches sax et clarinette.
+
+8
+00:00:53,000 --> 00:00:57,000
+Quelle anche aujourd'hui ? Quand la retirer ?
+
+9
+00:00:57,000 --> 00:01:00,500
+Le sujet fait 90%. Le code, une journée.
+
+10
+00:01:00,500 --> 00:01:02,900
+Ensuite : concevoir l'algorithme.

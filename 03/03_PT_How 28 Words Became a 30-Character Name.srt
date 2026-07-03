@@ -1,0 +1,28 @@
+1
+00:00:03,000 --> 00:00:06,500
+b-1: dar nome à app.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do [b-1].
+
+3
+00:00:16,500 --> 00:00:20,000
+Chuva de ideias para as palavras-chave.
+
+4
+00:00:20,000 --> 00:00:24,000
+O campo Nome tem 30 caracteres.
+
+5
+00:00:24,000 --> 00:00:28,000
+Sax ancora o nome. Clarinete para o subtítulo.
+
+6
+00:00:28,000 --> 00:00:32,000
+Sax Reed Log: Rotation Tracker
+Campo Nome: 30/30.
+
+7
+00:00:32,000 --> 00:00:33,500
+A seguir: dois repositórios git.

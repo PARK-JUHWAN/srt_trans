@@ -1,0 +1,40 @@
+1
+00:00:03,000 --> 00:00:06,500
+testflight: testar a sério.
+
+2
+00:00:07,000 --> 00:00:11,000
+A revisão beta falha sem info de teste.
+
+3
+00:00:17,000 --> 00:00:21,000
+A build assinala Missing Compliance.
+
+4
+00:00:25,000 --> 00:00:29,000
+Resolve-o: a encriptação é None.
+
+5
+00:00:41,000 --> 00:00:45,000
+Cria um grupo de teste interno.
+
+6
+00:00:49,000 --> 00:00:53,000
+Adiciona-te. És o testador número um.
+
+7
+00:01:09,000 --> 00:01:13,000
+O convite chega à tua caixa de entrada.
+
+8
+00:01:23,000 --> 00:01:27,000
+Abre-o no telemóvel.
+Instala pelo TestFlight.
+
+9
+00:01:37,000 --> 00:01:41,000
+Corre em hardware real.
+
+10
+00:01:47,000 --> 00:01:51,000
+A seguir: rever e submeter.

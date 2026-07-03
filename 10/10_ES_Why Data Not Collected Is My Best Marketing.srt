@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+g: info de la app y privacidad.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [g].
+
+3
+00:00:33,000 --> 00:00:37,000
+Categoría, clasificación por edad, lo básico.
+
+4
+00:01:31,000 --> 00:01:35,000
+Subtítulo: Clarinet Reed Care.
+
+5
+00:01:35,000 --> 00:01:39,000
+Clarinete aquí; Sax se queda con el Nombre.
+
+6
+00:01:51,000 --> 00:01:55,000
+Privacidad de la app: declara el uso de datos.
+
+7
+00:02:01,000 --> 00:02:05,000
+Ubicación (clima) y compras.
+
+8
+00:02:13,000 --> 00:02:17,000
+Marca: no para rastreo.
+
+9
+00:02:37,000 --> 00:02:41,000
+Etiqueta: Data Not Linked to You.
+
+10
+00:02:43,000 --> 00:02:46,000
+Sigue: la suscripción.

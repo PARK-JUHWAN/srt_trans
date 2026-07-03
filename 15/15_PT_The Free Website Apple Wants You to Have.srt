@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+l: pôr o site online.
+
+2
+00:00:07,000 --> 00:00:10,500
+Command: do [l-1].
+
+3
+00:00:25,000 --> 00:00:29,500
+Vai buscar a tag de verificação
+à Search Console.
+
+4
+00:01:00,000 --> 00:01:04,000
+Quatro ficheiros para o site.
+
+5
+00:01:05,000 --> 00:01:09,000
+O site vai para o repositório público.
+
+6
+00:01:43,000 --> 00:01:47,000
+O Pages começa desligado. Liga-o.
+
+7
+00:01:58,000 --> 00:02:02,000
+Agora a página está online.
+
+8
+00:02:05,000 --> 00:02:09,000
+A seguir: o Claude Code constrói a app.

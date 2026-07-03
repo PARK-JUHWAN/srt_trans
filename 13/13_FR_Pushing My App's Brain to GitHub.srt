@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+j : pousser la spec.
+
+2
+00:00:07,000 --> 00:00:11,000
+Le repo public, c'est juste le site.
+La spec reste privée.
+
+3
+00:00:12,000 --> 00:00:15,500
+Pas de PowerShell ? Passe par l'envoi web.
+
+4
+00:00:19,000 --> 00:00:23,000
+Glisse CLAUDE.md dans le navigateur.
+
+5
+00:00:26,500 --> 00:00:30,000
+Un commit et c'est poussé.
+
+6
+00:00:30,500 --> 00:00:33,000
+Ensuite : les slogans des captures.

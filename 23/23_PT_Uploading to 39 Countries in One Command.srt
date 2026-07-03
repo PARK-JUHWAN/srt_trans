@@ -1,0 +1,43 @@
+1
+00:00:03,000 --> 00:00:06,500
+fast: localizar a ficha inteira.
+
+2
+00:00:09,000 --> 00:00:13,000
+Sem screenshots. Sem traduções.
+
+3
+00:00:17,000 --> 00:00:21,000
+Seis screenshots inseridos.
+Todo o resto é automatizado.
+
+4
+00:00:57,000 --> 00:01:01,000
+O Claude Code traduz tudo.
+
+5
+00:01:35,000 --> 00:01:39,000
+Gera um screenshot por locale.
+
+6
+00:01:45,000 --> 00:01:49,000
+O app_config guarda os IDs.
+Uma API key autentica-te.
+
+7
+00:02:03,000 --> 00:02:07,000
+build_fastlane.py constrói tudo.
+39 locales. 234 ficheiros de screenshot.
+
+8
+00:02:07,500 --> 00:02:11,000
+Um comando: fastlane upload.
+
+9
+00:02:21,000 --> 00:02:25,000
+Atualiza. Cada locale está online.
+
+10
+00:02:26,000 --> 00:02:30,000
+A seguir: os metadados da subscrição.
+Desta vez, à mão.

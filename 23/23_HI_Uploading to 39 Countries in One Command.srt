@@ -1,0 +1,43 @@
+1
+00:00:03,000 --> 00:00:06,500
+fast: पूरी listing localize करना।
+
+2
+00:00:09,000 --> 00:00:13,000
+कोई screenshots नहीं। कोई translations नहीं।
+
+3
+00:00:17,000 --> 00:00:21,000
+छह screenshots डालें।
+बाकी सब automated है।
+
+4
+00:00:57,000 --> 00:01:01,000
+Claude Code इसे translate करता है।
+
+5
+00:01:35,000 --> 00:01:39,000
+यह हर locale के लिए एक screenshot बनाता है।
+
+6
+00:01:45,000 --> 00:01:49,000
+app_config में IDs होती हैं।
+एक API key आपको sign in कराती है।
+
+7
+00:02:03,000 --> 00:02:07,000
+build_fastlane.py सब कुछ बना देता है।
+39 locales। 234 screenshot files।
+
+8
+00:02:07,500 --> 00:02:11,000
+एक command: fastlane upload.
+
+9
+00:02:21,000 --> 00:02:25,000
+Refresh करें। हर locale live है।
+
+10
+00:02:26,000 --> 00:02:30,000
+आगे: subscription metadata।
+इस बार, हाथ से।

@@ -1,0 +1,35 @@
+1
+00:00:03,000 --> 00:00:06,500
+b-2: die Repos anlegen.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [b-2].
+
+3
+00:00:12,000 --> 00:00:16,000
+portfolio.txt prüfen. Keine Namenskollision.
+
+4
+00:00:16,000 --> 00:00:20,000
+Zwei Repos für eine App.
+
+5
+00:00:20,000 --> 00:00:24,000
+Privat = Code. Öffentlich = Web.
+
+6
+00:00:25,000 --> 00:00:29,000
+gh repo create. Einfügen und ausführen.
+
+7
+00:00:47,000 --> 00:00:51,000
+Kein PowerShell? Dann über das Web.
+
+8
+00:01:11,000 --> 00:01:15,000
+Sichtbarkeit pro Repo einstellen.
+
+9
+00:01:15,000 --> 00:01:17,500
+Als Nächstes: im Portfolio eintragen.

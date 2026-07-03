@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+d-2: den Bauplan prüfen.
+
+2
+00:00:09,000 --> 00:00:13,000
+Eine zweite KI prüft den Bauplan.
+
+3
+00:00:25,000 --> 00:00:29,000
+Sie prüft CLAUDE.md anhand der Regeln.
+
+4
+00:00:31,000 --> 00:00:35,000
+Die Maschine findet, was du übersiehst.
+
+5
+00:00:53,000 --> 00:00:57,000
+Den Bericht zurück an die schreibende KI schicken.
+
+6
+00:01:19,000 --> 00:01:23,000
+Sie schreibt den Bauplan neu.
+
+7
+00:01:25,000 --> 00:01:29,000
+Der Knackpunkt? Der manuelle Schritt ergänzt es später.
+Vertrau der Reihenfolge, nicht dem Checker.
+
+8
+00:01:29,500 --> 00:01:32,900
+Als Nächstes: den App Store-Eintrag anlegen.

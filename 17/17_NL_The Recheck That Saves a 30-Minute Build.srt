@@ -1,0 +1,19 @@
+1
+00:00:03,000 --> 00:00:06,500
+q: opnieuw checken vóór de build.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [q].
+
+3
+00:00:19,000 --> 00:00:23,000
+De recheck-prompt is klaar.
+
+4
+00:00:25,000 --> 00:00:29,500
+Geef het aan Claude Code.
+
+5
+00:00:30,500 --> 00:00:33,000
+Volgende: de lokale build.

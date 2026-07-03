@@ -1,0 +1,31 @@
+1
+00:00:03,000 --> 00:00:06,500
+c-1: de app noteren.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [c-1].
+
+3
+00:00:12,000 --> 00:00:16,000
+Het geeft één regel terug.
+
+4
+00:00:17,000 --> 00:00:21,000
+Geen code hier. Dit kun jij.
+
+5
+00:00:21,000 --> 00:00:25,000
+portfolio.txt openen. Platte tekst.
+
+6
+00:00:25,000 --> 00:00:29,000
+Plak het als regel 50. Opslaan.
+
+7
+00:00:29,000 --> 00:00:31,500
+Bij de volgende onderwerpzoektocht wordt dit overgeslagen.
+
+8
+00:00:31,500 --> 00:00:33,000
+Volgende: CLAUDE.md schrijven.

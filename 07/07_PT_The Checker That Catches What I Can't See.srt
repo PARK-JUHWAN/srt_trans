@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+d-2: inspecionar o plano.
+
+2
+00:00:09,000 --> 00:00:13,000
+Uma segunda IA verifica o plano.
+
+3
+00:00:25,000 --> 00:00:29,000
+Verifica o CLAUDE.md face às regras.
+
+4
+00:00:31,000 --> 00:00:35,000
+A máquina apanha o que te escapa.
+
+5
+00:00:53,000 --> 00:00:57,000
+Envia o relatório de volta ao redator.
+
+6
+00:01:19,000 --> 00:01:23,000
+Ele reescreve o plano.
+
+7
+00:01:25,000 --> 00:01:29,000
+O segredo? O manual adiciona-o mais tarde.
+Confia na sequência, não no verificador.
+
+8
+00:01:29,500 --> 00:01:32,900
+A seguir: criar a ficha na App Store.

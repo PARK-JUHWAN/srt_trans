@@ -1,0 +1,24 @@
+1
+00:00:03,000 --> 00:00:06,500
+j: subir la especificación.
+
+2
+00:00:07,000 --> 00:00:11,000
+El repo público es solo el sitio web.
+La especificación se queda en privado.
+
+3
+00:00:12,000 --> 00:00:15,500
+¿Sin PowerShell? Usa la subida por la web.
+
+4
+00:00:19,000 --> 00:00:23,000
+Arrastra CLAUDE.md al navegador.
+
+5
+00:00:26,500 --> 00:00:30,000
+Un commit y queda subido.
+
+6
+00:00:30,500 --> 00:00:33,000
+Sigue: los eslóganes de las capturas.

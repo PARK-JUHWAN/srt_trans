@@ -1,0 +1,43 @@
+1
+00:00:03,000 --> 00:00:06,500
+fast: den ganzen Eintrag lokalisieren.
+
+2
+00:00:09,000 --> 00:00:13,000
+Keine Screenshots. Keine Übersetzungen.
+
+3
+00:00:17,000 --> 00:00:21,000
+Sechs Screenshots rein.
+Alles andere läuft automatisch.
+
+4
+00:00:57,000 --> 00:01:01,000
+Claude Code übersetzt es.
+
+5
+00:01:35,000 --> 00:01:39,000
+Es rendert einen Screenshot pro Locale.
+
+6
+00:01:45,000 --> 00:01:49,000
+app_config hält die IDs.
+Ein API-Key meldet dich an.
+
+7
+00:02:03,000 --> 00:02:07,000
+build_fastlane.py baut alles.
+39 Locales. 234 Screenshot-Dateien.
+
+8
+00:02:07,500 --> 00:02:11,000
+Ein Befehl: fastlane upload.
+
+9
+00:02:21,000 --> 00:02:25,000
+Neu laden. Jede Locale ist live.
+
+10
+00:02:26,000 --> 00:02:30,000
+Als Nächstes: die Abo-Metadaten.
+Diesmal von Hand.

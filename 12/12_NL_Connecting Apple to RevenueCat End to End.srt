@@ -1,0 +1,44 @@
+1
+00:00:03,000 --> 00:00:06,500
+i: RevenueCat verbinden.
+
+2
+00:00:18,000 --> 00:00:22,000
+Hier komt het geld binnen.
+
+3
+00:00:26,000 --> 00:00:30,000
+Nieuwe app-configuratie.
+De Bundle ID moet kloppen.
+
+4
+00:01:01,000 --> 00:01:06,000
+Nieuw product. De Identifier moet matchen.
+Eén teken verkeerd en het verbindt nooit.
+
+5
+00:01:17,000 --> 00:01:21,000
+Koppel het aan de Pro-entitlement.
+
+6
+00:01:39,000 --> 00:01:44,000
+Voeg het toe aan de default offering.
+De keten moet doorlopen.
+
+7
+00:01:55,000 --> 00:01:59,000
+Twee soorten keys hier.
+Secrets komen nooit in je code.
+
+8
+00:02:09,000 --> 00:02:13,000
+Kopieer de publieke SDK-key.
+De schrijver bakt hem in de code.
+
+9
+00:02:14,000 --> 00:02:18,000
+Een echte key, nooit een placeholder.
+
+10
+00:02:18,500 --> 00:02:20,000
+Volgende: de definitieve CLAUDE.md pushen.

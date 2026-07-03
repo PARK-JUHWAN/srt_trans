@@ -1,0 +1,32 @@
+1
+00:00:03,000 --> 00:00:06,500
+N: der lokale Build.
+
+2
+00:00:11,000 --> 00:00:15,000
+Das Repo auf den PC klonen.
+
+3
+00:00:23,000 --> 00:00:27,000
+Das App-Icon in GPT erstellen.
+
+4
+00:00:47,000 --> 00:00:51,000
+In assets/icon ablegen.
+
+5
+00:00:57,000 --> 00:01:01,500
+flutter create erzeugt iOS neu.
+Diese Dateien nie von Hand schreiben.
+
+6
+00:01:11,000 --> 00:01:15,000
+Das neu erzeugte Projekt committen.
+
+7
+00:01:16,000 --> 00:01:20,000
+Direkt auf main pushen.
+
+8
+00:01:20,500 --> 00:01:22,500
+Als Nächstes: der Cloud-Build.

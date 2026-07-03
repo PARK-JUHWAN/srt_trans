@@ -1,0 +1,36 @@
+1
+00:00:03,000 --> 00:00:06,500
+f : rédiger la fiche.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do only [f].
+
+3
+00:00:17,000 --> 00:00:21,000
+Ça rédige toute la page de la boutique.
+
+4
+00:00:25,000 --> 00:00:29,000
+Promo, description, mots-clés, URLs.
+
+5
+00:00:33,000 --> 00:00:37,500
+Le lien EULA est la dernière ligne.
+Si tu l'oublies, refus immédiat.
+
+6
+00:00:49,000 --> 00:00:53,000
+Les mots-clés évitent ceux du Nom.
+
+7
+00:00:53,000 --> 00:00:57,000
+URL d'assistance renseignée, Marketing facultative.
+
+8
+00:01:15,000 --> 00:01:19,000
+Puis des notes pour l'examinateur.
+
+9
+00:01:23,000 --> 00:01:26,000
+Ensuite : sous-titre et confidentialité.

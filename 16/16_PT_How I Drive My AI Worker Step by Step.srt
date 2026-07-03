@@ -1,0 +1,52 @@
+1
+00:00:03,000 --> 00:00:06,500
+k: conduzir o worker.
+
+2
+00:00:09,000 --> 00:00:13,000
+Command: do [k].
+
+3
+00:00:15,000 --> 00:00:19,000
+O Claude escreve o prompt do Passo 1.
+
+4
+00:00:19,500 --> 00:00:23,500
+Passo 1: gerar a estrutura do projeto.
+
+5
+00:00:31,000 --> 00:00:35,000
+Entrega-o ao Claude Code.
+do [step1].
+
+6
+00:00:57,000 --> 00:01:01,000
+Fez push para uma branch lateral.
+
+7
+00:01:03,000 --> 00:01:07,000
+Um commit. Oitenta ficheiros alterados.
+
+8
+00:01:07,500 --> 00:01:11,500
+Não pode fazer push para a main. Tu fazes merge.
+
+9
+00:01:23,000 --> 00:01:27,000
+O Claude Code assinala um desvio.
+
+10
+00:01:33,000 --> 00:01:37,000
+Aprovas. Segue para o passo seguinte.
+
+11
+00:01:43,000 --> 00:01:47,000
+Cada passo: prompt, executar, merge.
+
+12
+00:01:53,000 --> 00:01:57,000
+Dez passos. Dez merges. Tudo integrado.
+
+13
+00:01:59,000 --> 00:02:01,500
+A seguir: a build.

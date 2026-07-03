@@ -1,0 +1,35 @@
+1
+00:00:03,000 --> 00:00:06,500
+b-2: de repo's aanmaken.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [b-2].
+
+3
+00:00:12,000 --> 00:00:16,000
+portfolio.txt checken. Geen naamconflict.
+
+4
+00:00:16,000 --> 00:00:20,000
+Twee repo's voor één app.
+
+5
+00:00:20,000 --> 00:00:24,000
+Privé = code. Openbaar = web.
+
+6
+00:00:25,000 --> 00:00:29,000
+gh repo create. Plakken en uitvoeren.
+
+7
+00:00:47,000 --> 00:00:51,000
+Geen PowerShell? Gebruik dan het web.
+
+8
+00:01:11,000 --> 00:01:15,000
+Zichtbaarheid per repo instellen.
+
+9
+00:01:15,000 --> 00:01:17,500
+Volgende: in de portfolio noteren.

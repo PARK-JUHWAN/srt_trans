@@ -1,0 +1,44 @@
+1
+00:00:03,000 --> 00:00:06,500
+i: RevenueCat verbinden.
+
+2
+00:00:18,000 --> 00:00:22,000
+Hier landet das Geld.
+
+3
+00:00:26,000 --> 00:00:30,000
+Neue App-Konfiguration.
+Die Bundle ID muss passen.
+
+4
+00:01:01,000 --> 00:01:06,000
+Neues Produkt. Den Identifier abgleichen.
+Ein Zeichen falsch, und nichts verbindet sich.
+
+5
+00:01:17,000 --> 00:01:21,000
+An das Pro-Entitlement anhängen.
+
+6
+00:01:39,000 --> 00:01:44,000
+Zum Default-Offering hinzufügen.
+Die Kette muss durchgehen.
+
+7
+00:01:55,000 --> 00:01:59,000
+Zwei Key-Typen hier.
+Secrets kommen nie in den Code.
+
+8
+00:02:09,000 --> 00:02:13,000
+Den öffentlichen SDK-Key kopieren.
+Die schreibende KI backt ihn in den Code ein.
+
+9
+00:02:14,000 --> 00:02:18,000
+Ein echter Key, nie ein Platzhalter.
+
+10
+00:02:18,500 --> 00:02:20,000
+Als Nächstes: die finale CLAUDE.md pushen.

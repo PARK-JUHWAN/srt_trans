@@ -1,0 +1,59 @@
+1
+00:00:03,000 --> 00:00:06,500
+S: plak het in App Store Connect.
+
+2
+00:00:16,000 --> 00:00:20,000
+Pro Monthly: Missing Metadata.
+
+3
+00:00:26,000 --> 00:00:30,000
+Eerst de groepslokalisatie.
+
+4
+00:00:31,000 --> 00:00:34,000
+Voeg er een toe. Kies de taal.
+
+5
+00:00:34,500 --> 00:00:38,000
+Plak de weergavenaam van de groep.
+
+6
+00:00:38,500 --> 00:00:42,000
+Behoud "Use App Name." Aanmaken.
+
+7
+00:00:47,000 --> 00:00:51,000
+Herhaal voor elke taal.
+
+8
+00:01:03,000 --> 00:01:07,000
+Dan het abonnement, Pro Monthly.
+
+9
+00:01:17,000 --> 00:01:21,000
+Voeg een lokalisatie toe. Kies de taal.
+
+10
+00:01:21,500 --> 00:01:25,000
+Weergavenaam: Ctrl+C, plakken.
+
+11
+00:01:25,500 --> 00:01:29,000
+Beschrijving: Ctrl+C, plakken. Toevoegen.
+
+12
+00:01:33,000 --> 00:01:37,000
+Elke taal, helemaal opnieuw.
+
+13
+00:02:21,000 --> 00:02:25,000
+Add for Review. Indienen.
+
+14
+00:02:29,000 --> 00:02:33,000
+Wachten op review.
+
+15
+00:02:33,500 --> 00:02:34,600
+Volgende: het oordeel.

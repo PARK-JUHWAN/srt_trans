@@ -1,0 +1,23 @@
+1
+00:00:03,000 --> 00:00:06,500
+d-1: CLAUDE.md schreiben.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [d-1].
+
+3
+00:00:12,000 --> 00:00:16,000
+Die Struktur des Beispiels nachbauen.
+
+4
+00:00:19,000 --> 00:00:23,000
+CLAUDE.md ist fertig.
+
+5
+00:00:23,000 --> 00:00:28,000
+Claude Code baut allein daraus.
+
+6
+00:00:29,000 --> 00:00:32,000
+Als Nächstes: CLAUDE.md prüfen.

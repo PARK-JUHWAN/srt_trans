@@ -1,0 +1,59 @@
+1
+00:00:03,000 --> 00:00:06,500
+S: pégalo en App Store Connect.
+
+2
+00:00:16,000 --> 00:00:20,000
+Pro Monthly: Missing Metadata.
+
+3
+00:00:26,000 --> 00:00:30,000
+Primero, la localización del grupo.
+
+4
+00:00:31,000 --> 00:00:34,000
+Añade una. Elige el idioma.
+
+5
+00:00:34,500 --> 00:00:38,000
+Pega el nombre visible del grupo.
+
+6
+00:00:38,500 --> 00:00:42,000
+Deja Use App Name. Crea.
+
+7
+00:00:47,000 --> 00:00:51,000
+Repite para cada idioma.
+
+8
+00:01:03,000 --> 00:01:07,000
+Luego la suscripción, Pro Monthly.
+
+9
+00:01:17,000 --> 00:01:21,000
+Añade una localización. Elige el idioma.
+
+10
+00:01:21,500 --> 00:01:25,000
+Nombre visible: Ctrl+C, pega.
+
+11
+00:01:25,500 --> 00:01:29,000
+Descripción: Ctrl+C, pega. Añade.
+
+12
+00:01:33,000 --> 00:01:37,000
+Cada idioma, otra vez desde el principio.
+
+13
+00:02:21,000 --> 00:02:25,000
+Añádelo para revisión. Envía.
+
+14
+00:02:29,000 --> 00:02:33,000
+En espera de revisión.
+
+15
+00:02:33,500 --> 00:02:34,600
+Sigue: el veredicto.

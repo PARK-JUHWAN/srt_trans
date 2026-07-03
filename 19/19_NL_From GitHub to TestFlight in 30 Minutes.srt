@@ -1,0 +1,68 @@
+1
+00:00:03,000 --> 00:00:06,500
+magic: bouwen op Codemagic.
+
+2
+00:00:10,000 --> 00:00:14,000
+Voeg de app toe. Verbind GitHub.
+
+3
+00:00:19,000 --> 00:00:23,000
+Kies de repo. Project: Flutter.
+
+4
+00:00:35,000 --> 00:00:39,000
+Bouw alleen iOS. Laat Android weg.
+
+5
+00:00:56,000 --> 00:00:59,500
+Modus: Release.
+
+6
+00:01:12,000 --> 00:01:16,000
+Code signing: Automatic.
+
+7
+00:01:27,000 --> 00:01:32,000
+Kies de Bundle ID uit de lijst.
+Eén key signeert elke app.
+
+8
+00:01:43,000 --> 00:01:47,000
+Vink Submit to TestFlight review aan.
+
+9
+00:01:53,000 --> 00:01:57,000
+Start de build op main.
+
+10
+00:02:07,000 --> 00:02:11,500
+Build mislukt. Scheme Runner niet gevonden.
+
+11
+00:02:21,000 --> 00:02:25,000
+Kopieer de fout. Geef hem aan de schrijver.
+
+12
+00:02:29,000 --> 00:02:33,000
+De fix: de iOS-bestanden opnieuw genereren.
+
+13
+00:02:41,000 --> 00:02:44,500
+Claude Code voert het door.
+
+14
+00:02:44,500 --> 00:02:49,000
+Push geblokkeerd. Merge de branch met de hand.
+
+15
+00:02:57,000 --> 00:03:01,000
+Trigger de build opnieuw.
+
+16
+00:03:07,000 --> 00:03:11,000
+Build klaar. Groen vinkje.
+
+17
+00:03:11,500 --> 00:03:14,000
+Volgende: TestFlight op een echt toestel.

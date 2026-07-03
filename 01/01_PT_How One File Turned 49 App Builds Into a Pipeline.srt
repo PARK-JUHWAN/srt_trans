@@ -1,0 +1,39 @@
+1
+00:00:03,000 --> 00:00:06,500
+App #50. a-1: seleção do tema.
+
+2
+00:00:06,500 --> 00:00:10,000
+Lê primeiro o [ios_head.txt].
+
+3
+00:00:21,000 --> 00:00:25,000
+Command: do [a-1].
+
+4
+00:00:37,000 --> 00:00:41,000
+O portfólio está cheio de apps de meteorologia.
+
+5
+00:00:41,000 --> 00:00:45,000
+Procura noutro grupo de problemas.
+
+6
+00:00:45,000 --> 00:00:49,000
+Ideias fracas, cortadas. Demasiado parecida. SALTAR.
+
+7
+00:00:49,000 --> 00:00:53,000
+Tema: registo de palhetas de sax e clarinete.
+
+8
+00:00:53,000 --> 00:00:57,000
+Que palheta hoje? Quando a descartar?
+
+9
+00:00:57,000 --> 00:01:00,500
+O tema é 90%. O código é um dia.
+
+10
+00:01:00,500 --> 00:01:02,900
+A seguir: desenhar o algoritmo.

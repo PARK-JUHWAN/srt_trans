@@ -1,0 +1,35 @@
+1
+00:00:03,000 --> 00:00:06,500
+b-2: crear los repos.
+
+2
+00:00:07,000 --> 00:00:11,000
+Command: do [b-2].
+
+3
+00:00:12,000 --> 00:00:16,000
+Revisa portfolio.txt. Sin choque de nombres.
+
+4
+00:00:16,000 --> 00:00:20,000
+Dos repos para una app.
+
+5
+00:00:20,000 --> 00:00:24,000
+Privado = código. Público = web.
+
+6
+00:00:25,000 --> 00:00:29,000
+gh repo create. Pega y ejecuta.
+
+7
+00:00:47,000 --> 00:00:51,000
+¿Sin PowerShell? Usa la web.
+
+8
+00:01:11,000 --> 00:01:15,000
+Ajusta la visibilidad de cada repo.
+
+9
+00:01:15,000 --> 00:01:17,500
+Sigue: regístralo en el portafolio.
